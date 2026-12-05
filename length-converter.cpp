@@ -98,7 +98,7 @@ int main() {
         cin >> value;
 
         while (cin.fail() || value < 0) {
-            cout << "Invalid input. Please enter a numeric value: ";
+            cout << "Invalid input. Please enter a positive numeric value: ";
 
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
