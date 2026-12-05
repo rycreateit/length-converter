@@ -1,0 +1,13 @@
+# Compiled executable
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# IDE and editor files
+.vscode/
